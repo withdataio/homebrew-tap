@@ -1,6 +1,6 @@
 cask "rdf-studio" do
   version "1.0.1"
-  sha256 "70f7621ad9099d6eb6eb5b50820c76632f74c09eaf0b9db18b8f4cf341506df4"
+  sha256 "73ea1de6687954adb1c3779b9d312765fffc8ba2394d1efb8b7457483fecc08c"
 
   url "https://www.withdata.com/down/RdfStudio-#{version}.pkg"
   name "RdfStudio"
