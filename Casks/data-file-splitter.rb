@@ -1,6 +1,6 @@
 cask "data-file-splitter" do
-  version "2.6.4"
-  sha256 "47cfd8b22e696a124446ee1d22ab17a78a801a2790e7c720ce95f18c26f6bf40"
+  version "2.7.1"
+  sha256 "034b29d35b5ee69b1d5d40d29b82f08f4d1eae08e919c0244e4c0eec71bae2a6"
 
   url "https://www.withdata.com/down/DataFileSplitter-#{version}.pkg"
   name "DataFileSplitter"
