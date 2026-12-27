@@ -1,6 +1,6 @@
 cask "sql-dump-splitter" do
-  version "1.5.1"
-  sha256 "bc698c1a032b7ea710dc040b23c38ab5b6d91807bf4b39dbf74be62247dc7d62"
+  version "1.6.1"
+  sha256 "6791dc4fb2140b352de411281ef18ea2c9a854f793adb1e38bf4f4de2f94f021"
 
   url "https://www.withdata.com/down/SQLDumpSplitter-#{version}.pkg"
   name "SQLDumpSplitter"
