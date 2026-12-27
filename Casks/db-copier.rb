@@ -1,6 +1,6 @@
 cask "db-copier" do
-  version "3.1.2"
-  sha256 "98c7b3dd88c7421f9542ee689e87865112dc0c285c5fd885d865f8a4f812e0c4"
+  version "3.2.1"
+  sha256 "06c4d1e6b7c7fc1bd7f62fb25a55aab642e87ebcc066c81cc8fc96069fce8c5d"
 
   url "https://www.withdata.com/down/DBCopier-#{version}.pkg"
   name "DBCopier"
