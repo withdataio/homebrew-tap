@@ -1,6 +1,6 @@
 cask "db-loader" do
-  version "3.7.3"
-  sha256 "c2fa7b1377bf21a414319bb7e9dd558967d757790f7ddcd770402ebfa39e7746"
+  version "3.8.1"
+  sha256 "750dba3dc979cc9d6864f2b01134ea8658e7088ea5b6b6d4bed675209c011103"
 
   url "https://www.withdata.com/down/DBLoader-#{version}.pkg"
   name "DBLoader"
