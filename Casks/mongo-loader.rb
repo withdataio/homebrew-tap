@@ -1,6 +1,6 @@
 cask "mongo-loader" do
-  version "3.0.1"
-  sha256 "559249c70b5227308ee6b240ec89753537bd0bd3c7676a731470347b15e4a3a6"
+  version "3.1.1"
+  sha256 "6fc8811f56b10db3bd836a884c6acab3bd857a27d8d26873500b980534e8dd33"
 
   url "https://www.withdata.com/down/MongoLoader-#{version}.pkg"
   name "MongoLoader"
