@@ -1,6 +1,6 @@
 cask "db-to-file" do
-  version "3.1.2"
-  sha256 "acebefeb2978ef78f7ddea269cc35803a9de22837d19f5083519da180defe706"
+  version "3.2.1"
+  sha256 "bd5988573f417d7929b561f4d87609c6978cf2369c0300fdea095a1546b74eb3"
 
   url "https://www.withdata.com/down/DBToFile-#{version}.pkg"
   name "DBToFile"
