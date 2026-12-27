@@ -1,6 +1,6 @@
 cask "data-file-converter" do
-  version "6.6.6"
-  sha256 "d03d46ae3a85015ba5a38f5e1a262e4d496074737e936f1439269d217ceb99a3"
+  version "6.7.1"
+  sha256 "800a2f338d7718087939bfcfe51107e4e73c179f6d0210c23d7997d2d5c673b0"
 
   url "https://www.withdata.com/down/DataFileConverter-#{version}.pkg"
   name "DataFileConverter"
