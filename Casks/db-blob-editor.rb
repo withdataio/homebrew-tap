@@ -1,6 +1,6 @@
 cask "db-blob-editor" do
-  version "8.6.1"
-  sha256 "a7f4ec287c73395b55567d73305565ad869a8db6d079af0e937774c93948ad87"
+  version "8.7.1"
+  sha256 "290ced3ca2c4a3e82ae5240fb8fb24a313aa2edd1836c9274a0e92828646148b"
 
   url "https://www.withdata.com/down/DBBlobEditor-#{version}.pkg"
   name "DBBlobEditor"
