@@ -1,6 +1,6 @@
 cask "excel-data-transformer" do
-  version "2.1.1"
-  sha256 "d09ac7359799b218ea9f1e82314424044794eb4f89b0aa52704d32a6df7ae4d9"
+  version "2.2.1"
+  sha256 "ba5f05372f58a0736097270e3d3055f42cc0757589c32c810db7f87591b257a9"
 
   url "https://www.withdata.com/down/ExcelDataTransformer-#{version}.pkg"
   name "ExcelDataTransformer"
