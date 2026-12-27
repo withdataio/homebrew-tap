@@ -1,6 +1,6 @@
 cask "mongo-to-db" do
-  version "3.1.1"
-  sha256 "b0c1ec79ba32d0ded130a2e6289773c236ebbe9ce2cc13599d040e2e4e7e2f2f"
+  version "3.2.1"
+  sha256 "62330c50bce00e518a22c6fdd8633bfc1d860287c63ceefda4923ba6ba421ce4"
 
   url "https://www.withdata.com/down/MongoToDB-#{version}.pkg"
   name "MongoToDB"
