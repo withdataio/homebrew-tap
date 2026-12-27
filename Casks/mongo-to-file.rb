@@ -1,6 +1,6 @@
 cask "mongo-to-file" do
-  version "4.9.1"
-  sha256 "8be03c23bc3c4e1e0b1e7456ae8bef6270cc426ad36d3da6f80f31163c45fe0c"
+  version "5.0.1"
+  sha256 "51d7ffe170af36df921b5e199800a51218e1d0bf3de0a0e91484bbe06348aec0"
 
   url "https://www.withdata.com/down/MongoToFile-#{version}.pkg"
   name "MongoToFile"
