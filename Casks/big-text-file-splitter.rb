@@ -1,6 +1,6 @@
 cask "big-text-file-splitter" do
-  version "4.4.1"
-  sha256 "f456cb00930eeed2b1bf2644f9ff23d504bbebe895e276fd46573568ca87f5ae"
+  version "4.5.1"
+  sha256 "0098635745cd0ca9b0a87f5875fd711b80793fc9c1c67b192d4d953529bfbcb8"
 
   url "https://www.withdata.com/down/BigTextFileSplitter-#{version}.pkg"
   name "BigTextFileSplitter"
